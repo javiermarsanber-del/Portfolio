@@ -1,0 +1,18 @@
+- Entra en Google y busca github.
+- Sing up (para registrarte y crear una cuenta en github y poder crear los repositorios).
+- Una vez creado nos proporcionará una URL, esa dirección será necesaria para vincular nuestro repositorio local.
+
+En local:
+* Crea una carpeta la cual utilizaras de repositorio local.
+* Desde la terminal, nos colocamos en la carpeta creada y escribiremos los siguientes comandos:
+    - git int    (Inicializa la carpeta, creando una nueva carpeta ".git")
+    - git config user.name "Nombre del repositorio creado"
+    - git config user.email "email utilizado para crear la cuenta de github"
+    - git remote add origin "URL que nos proporcionó Github al crear nuestro repositorio"
+
+*Listo, ya tenemos creado un repositorio en Github y en local en nuestra máquina.
+
+Comandos:
+    - git push
+
+
